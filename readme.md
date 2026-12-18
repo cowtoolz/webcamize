@@ -81,7 +81,6 @@ Usage: webcamize [OPTIONS...]
   -s,  --status                 Print a status report for webcamize and quit
   -c,  --camera NAME            Specify a camera to use by its name; autodetects by default
   -f,  --file [PATH]            Output to a file; if no argument is passed, output to stdout
-  -w,  --wait                   Daemonize the process, preventing it from exiting
   -x,  --no-convert             Don't convert from input format before writing
   -p,  --fps VALUE              Specify the maximum frames per second (default: 60)
 
